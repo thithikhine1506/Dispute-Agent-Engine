@@ -1,0 +1,20 @@
+[
+  {
+    "dispute_id": "DISP-1001",
+    "transaction_id": "TXN-88219",
+    "customer_id": "CUST-402",
+    "claimed_amount": 45.0,
+    "claimed_date": "2024-03-15",
+    "reason_code": "INCORRECT_AMOUNT",
+    "merchant_name": "Target Store #1024"
+  },
+  {
+    "dispute_id": "DISP-1002",
+    "transaction_id": "TXN-88220",
+    "customer_id": "CUST-911",
+    "claimed_amount": 150.0,
+    "claimed_date": "2024-03-16",
+    "reason_code": "INCORRECT_AMOUNT",
+    "merchant_name": "Walmart Supercenter"
+  }
+]

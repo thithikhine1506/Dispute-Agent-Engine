@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Secrets & Local Configuration
+.env
+*.env
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE & OS Artifacts
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary / Local Storage
+data/tmp/
+*.log
